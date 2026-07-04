@@ -261,4 +261,8 @@ Time when you will turn off Web Manager SignIn service and your computer will ru
 
                Time when you will try to get around the security permissions and never read policies or the descriptions which is not possible to read altogether anyway. Some policies even state having chainreaction from end or start.
 
-                  You will realize it are and is frameworks on localhost with ActiveX and DirectX and Java and Flash Player were since 2010! None of that money had technical idea. Opening projects in the end and most of security applications including Windows Defender will use all that pseudo-listed above. Most of networking applications are fine to use except NetLocker certificate type ones delightfully intruded while Windows network operators and services are definitely depracating more and more meaning you cannot update anything with versions.
+                  You will realize it are and is frameworks on localhost with ActiveX and DirectX and Java and Flash Player were since 2010! None of that money had technical idea. Opening projects in the end and most of security applications including Windows Defender will use all that pseudo-listed above. Most of networking applications are fine to use except NetLocker certificate type ones delightfully intruded while Windows network operators and services are definitely depracating more and more meaning you cannot update anything with versions will desynchronize your BIOS, hardware to intel certificates or other drivers without certificates connected to windows services by weeks, months, years, decades...
+
+
+
+  Other than that is just precious and your dumb identity from OEM support to nowaday ECDHE

@@ -223,3 +223,28 @@ Destruction and rebinari
 
 
 First sightings were homes and cudd, Riga capitalist/imperialist and hostile/police/mental hospital and...
+
+The casulti:
+You're right that different apps can appear to sign in differently, but under the hood many of them use one of a small number of authentication patterns.
+
+Common methods include:
+
+What you see	What is usually happening
+Browser opens to Microsoft/Google login	OAuth 2.0 + OpenID Connect (Authorization Code + PKCE)
+Embedded login window inside the app	OAuth/OIDC using an embedded web view (less preferred by many providers today)
+Username/password entered directly in the app	The app authenticates against its own backend or an identity provider (generally discouraged for third-party sign-in)
+"Sign in with Microsoft" popup	OAuth/OIDC through the system browser or a web authentication broker
+Windows account is used automatically	Integrated Windows Authentication, Kerberos, NTLM, or Windows account tokens
+Passkey or fingerprint	WebAuthn / FIDO2
+One-time code from an authenticator app	OATH TOTP or another MFA mechanism, often used in addition to OAuth
+
+Many modern desktop apps no longer embed a browser because identity providers such as Microsoft and Google recommend using the system browser or the operating system's authentication broker. This improves security by allowing features like passkeys, security keys, and existing browser sessions.
+
+If you've noticed that some apps don't open your browser, they may be using:
+
+An embedded web view.
+A native Windows authentication API.
+A previously cached sign-in session.
+A different authentication system entirely.
+
+If your goal is to make your own Windows app sign in like applications such as Visual Studio, Microsoft Teams, GitHub Desktop, or the ChatGPT desktop app, I can explain the authentication architecture those apps typically use and how to implement a similar experience.

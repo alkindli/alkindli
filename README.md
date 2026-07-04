@@ -248,3 +248,17 @@ A previously cached sign-in session.
 A different authentication system entirely.
 
 If your goal is to make your own Windows app sign in like applications such as Visual Studio, Microsoft Teams, GitHub Desktop, or the ChatGPT desktop app, I can explain the authentication architecture those apps typically use and how to implement a similar experience.
+
+Time when you will turn off Web Manager SignIn service and your computer will run often.
+
+    Time when you will turn off Windows management instrumentation and your computer will run. 
+
+        Time when you will turn on or off Distributed component services and your computer will run.
+
+            Time when you will turn off Windows update that will update one of these viruses named here.
+
+                 
+
+               Time when you will try to get around the security permissions and never read policies or the descriptions which is not possible to read altogether anyway. Some policies even state having chainreaction from end or start.
+
+                  You will realize it are and is frameworks on localhost with ActiveX and DirectX and Java and Flash Player were since 2010! None of that money had technical idea. Opening projects in the end and most of security applications including Windows Defender will use all that pseudo-listed above. Most of networking applications are fine to use except NetLocker certificate type ones delightfully intruded.

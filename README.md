@@ -1,5 +1,5 @@
 `I also drew a small typoffce image, see full image below
-How movable is distributed denial of service attack and pitifulness.
+How movable is distributed denial of service attack and pitifulness. One secret. File history can store online data live from BITS service on full operating system drive and rignt permissions.
 copy the programmatic, try to be prorammatic and images, the  microsoft windows is world wide web interface
 we discuss ow necessirable worldbildeless it is to have it public world wide interface, when browser loads internal remote server data only because of display driver, meaning the servers do someting else they are not connected to internet, other display drivers will show other data, but on same interface microsoft windows and seem or look similar most often slightly the user personal data will be targeted and damaged and reloaded, loaded or desynchronize from display adapter even if recording is off. Can it be toilets back? Or top of ceiling? Maybe buying...
  What is replication for? 

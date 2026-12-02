@@ -281,3 +281,4 @@ Even separate boot WinPE disks will Generate into BIOS the certificates.
 
 
   Reading this is hard to edit, but nothing is different so one out of one and best practice is add. It just means whatever and has to be and i awas writing it.
+Effort? Except whom, none, give it none. That is my advice. 12/2/2026.

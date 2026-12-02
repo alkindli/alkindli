@@ -280,4 +280,4 @@ Even separate boot WinPE disks will Generate into BIOS the certificates.
   Inspections ... take the advantage in its media, it is the funny part. Let known or not, 
 
 
-  Reading this is hard to edit, but nothing is different so one out of one and best practice is add.
+  Reading this is hard to edit, but nothing is different so one out of one and best practice is add. It just means whatever and has to be and i awas writing it.
